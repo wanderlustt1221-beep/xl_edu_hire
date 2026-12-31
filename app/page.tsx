@@ -54,12 +54,12 @@ return (!filter||filter===group(i))&&<button key={role} className="job" onClick=
 {step===4?<div className="success"><Check size={46}/><h2 id="title">Application received</h2><p>Reference <strong>{receipt}</strong></p><p>XL Classes will contact you via WhatsApp with further information.</p><button className="btn" onClick={()=>modal.current?.close()}>Done</button></div>:<>
 <div className="label">Application · {step+1} of 4</div>
 <h2 id="title">{steps[step]}</h2><div className="progress"><div style={{width:25*(step+1)+'%'}}/></div>
-<form key={step} onSubmit={submit}>
+<form method="post" key={step} onSubmit={submit}>
 {step<3?<div className="inputs">{all[step].map(({key,label,type,options})=>{
 const props={required:true,name:key,value:d[key]||'',onChange:(e:React.ChangeEvent<HTMLInputElement|HTMLSelectElement>)=>set({...d,[key]:e.target.value})}
 return <label key={key}>{label}{options?<select {...props}><option value="">Select an option</option>{options.map(v=><option key={v}>{v}</option>)}</select>:<input {...props} type={type} maxLength={100} min={type==='date'?'1900-01-01':type==='number'?1:undefined} max={type==='date'?new Date().toISOString().slice(0,10):type==='number'?99999999:undefined} placeholder={type==='tel'?'10-digit mobile number':''} pattern={type==='tel'?'[6-9][0-9]{9}':type==='email'?'[^@ ]+@[^@ ]+\\.[^@ ]+':type==='text'?'.*\\p{L}.*':undefined} title={type==='text'?'Include at least one letter':undefined}/>}</label>})}</div>:<>
 {all.map((a,i)=><div className="review" key={i}><button type="button" onClick={()=>go(i)} disabled={busy}>Edit {steps[i].toLowerCase()}</button>{a.map(f=><div key={f.key}><span>{f.label}</span><b>{d[f.key]}</b></div>)}</div>)}
-<label className="consent"><input required type="checkbox" checked={d.consent==='yes'} onChange={e=>set({...d,consent:e.target.checked?'yes':''})}/>I agree to send these details to XL Classes via Telegram for recruitment and receive updates on WhatsApp.</label></>}
+<label className="consent"><input required type="checkbox" checked={d.consent==='yes'} onChange={e=>set({...d,consent:e.target.checked?'yes':''})}/>I agree that XL Classes may store my application, share it with its recruitment team via Telegram and contact me on WhatsApp.</label></>}
 {error&&<p className="error" role="alert">{error}</p>}
 <div className="controls">{step>0&&<button type="button" disabled={busy} onClick={()=>go(step-1)}>Back</button>}<button disabled={busy} className="btn">{busy?'Sending…':step===3?'Submit application':'Continue'} <ArrowRight/></button></div>
 <div className="info"><MessageCircle size={17}/> Application updates will be shared via WhatsApp.</div>

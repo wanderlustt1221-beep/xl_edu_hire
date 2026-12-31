@@ -1,0 +1,67 @@
+.desk{min-height:100dvh;background:#f7f6f2;color:#10243d;font:15px Arial,sans-serif}
+.desk *{box-sizing:border-box}
+.desk h1,.desk h2{font:normal 50px/1.08 Georgia,serif;letter-spacing:-.04em;margin:12px 0 0}
+.desk h2{font-size:31px;overflow-wrap:anywhere}
+.desk p,.desk small{color:#576578;line-height:1.6}
+.desk button,.desk a,.desk .tools,.desk .line,.desk .xlbrand,.desk .find,.desk .sign small{display:flex;gap:9px;align-items:center}
+.desk button,.desk a{font-weight:600;justify-content:center;font-size:14px}
+.desk button svg,.desk a svg,.desk .find svg{width:18px;height:18px}
+.desk .line{justify-content:space-between}
+.desk .xlbrand{font:bold 27px Georgia;letter-spacing:-1px}
+.desk .primary,.desk .outline{height:44px;border-radius:7px;padding:0 18px;background:#10243d;color:white}
+.desk .outline{background:white;color:#10243d;border:1px solid #dcdedc}
+.desk button:hover:not(:disabled),.desk a:hover{opacity:.8}
+.desk button:disabled{opacity:.42;cursor:default}
+.desk label{display:block;font-weight:600;margin:18px 0}
+.desk input,.desk select,.desk textarea{background:white;border:1px solid #d6d9dc;border-radius:7px;display:block;margin:7px 0 0;width:100%;height:46px;padding:0 13px;font:15px Arial;color:inherit}
+.desk textarea{resize:vertical;min-height:100px;padding:12px}
+.desk input:focus,.desk select:focus,.desk textarea:focus{outline:2px solid #b88640}
+.desk .kicker,.desk h3{color:#926526;letter-spacing:2px;text-transform:uppercase;font:bold 11px Arial}
+.desk.sign{display:grid;grid-template-columns:49% 51%;background:#fcfaf5}
+.sign section{display:grid;place-items:center;padding:46px 0}
+.sign section>div{width:min(82%,405px)}
+.sign aside{background:linear-gradient(0deg,#051b3433,transparent),url(/teacher.png) 75% center/cover}
+.sign .xlbrand{margin-bottom:75px}
+.sign em{color:#a27535}
+.sign .pass{position:relative;display:block}
+.sign .pass button{position:absolute;right:0;top:0;height:100%;padding:14px}
+.sign .pass input{padding-right:50px}
+.sign .primary{width:100%;height:50px;margin-top:26px}
+.sign small{display:flex;align-items:center;gap:7px;justify-content:center;margin-top:22px}
+.desk [role=alert]{color:#a02b26}
+.desk .ribbon{background:#0b203a;color:#fff;padding:16px 0}
+.desk .bound{width:min(92%,1240px);margin:auto}
+.desk .content{padding:54px 0}
+.desk .titlebar{align-items:flex-end}
+.desk .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 22px}
+.desk .stats button{flex-direction:column;align-items:start;justify-content:space-between;background:#fff;border:1px solid #e4e1da;padding:20px 22px;border-radius:12px;font-weight:400}
+.desk .stats b{font:34px Georgia}
+.desk .stats [aria-pressed=true]{background:#102943;color:#f7d69e;border-color:#102943}
+.desk .sheet{background:white;border-radius:14px;border:1px solid #e3e1db;overflow:hidden}
+.desk .find{padding:20px 24px;gap:14px}
+.desk .find label{flex:1;margin:0;position:relative}
+.desk .find input{padding-left:40px;margin:0}
+.desk .find svg{position:absolute;left:12px;top:14px}
+.desk .find select{width:21%;margin:0}
+.desk .record{display:grid;grid-template-columns:1.3fr 1.15fr 1.2fr .9fr .8fr 20px;align-items:center;gap:12px;width:100%;padding:18px 24px;border-top:1px solid #eeece7;font:14px/1.45 Arial;text-align:left}
+.desk .record:hover,.desk .colhead{background:#faf9f5}
+.desk .colhead{font-size:12px;color:#687280;padding-block:12px}
+.desk .record span{overflow-wrap:anywhere;min-width:0}
+.desk .record small{display:block;margin-top:4px}
+.desk .record i{background:#eef2f8;padding:6px 10px;border-radius:15px;font:12px Arial}
+.desk .sent,.desk .unsent{display:flex;align-items:center;gap:5px;color:#247257;font-size:13px}
+.desk .unsent{color:#a04622}
+.desk .bottom{padding:15px 22px;font-size:13px;color:#5d6775;border-top:1px solid #eee}
+.desk .zero{text-align:center;padding:64px 20px}
+.desk dialog{padding:32px;background:#fff;width:min(95%,580px);max-height:92dvh}
+.desk .pair{display:flex;justify-content:space-between;gap:16px;font-size:14px;padding:7px 0}
+.desk .pair b{text-align:right;overflow-wrap:anywhere;max-width:60%}
+.desk h3,.desk .delivery{margin-top:21px;padding:14px 0;border-top:1px solid #ddd}
+.desk .delivery button{color:#8b5919;text-decoration:underline}
+@media(max-width:850px){
+.desk.sign{display:block}.sign section{min-height:100dvh}.sign aside{display:none}.sign .xlbrand{margin-bottom:50px}
+.desk .record{grid-template-columns:1fr 1fr 18px}.desk .record span:nth-child(3){grid-row:3;grid-column:1/3;font-size:12px;color:#697785}.desk .record>svg{grid-column:3;grid-row:1/3}.desk .colhead{display:none}.desk .find{flex-wrap:wrap}.desk .find label{flex-basis:100%}.desk .find select{flex:1}.desk .stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+.desk h1{font-size:39px}.desk .titlebar{align-items:start;flex-direction:column;gap:20px}.desk .content{padding-top:32px}.desk .stats{margin:20px 0;gap:9px}.desk .stats button,.desk .record,.desk .find,.desk .bottom{padding:14px}.desk .stats button{font-size:13px}.desk dialog{padding:20px}.desk .primary,.desk .outline{padding-inline:13px}.desk input,.desk select,.desk textarea{font-size:16px}.desk .xlbrand{font-size:23px}
+}
