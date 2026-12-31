@@ -1,4 +1,5 @@
 # XL Classes | Staff recruitment
+Start with START-HERE.md for admin login and private JSON storage. If Telegram already works, keep your current token and chat ID.
 ## Telegram setup (Hinglish)
 1. Telegram par https://t.me/BotFather kholo. /newbot bhejo. Display name XL Classes Careers aur unique username ending in bot choose karo. Jo API token mile use private rakho.
 2. ZIP extract karo. Node.js 22 LTS ya 24 LTS install karo. Project ki .env file text editor mein kholo. TELEGRAM_BOT_TOKEN= ke baad token paste karke save karo. Token kisi chat, screenshot ya GitHub par share mat karo.
